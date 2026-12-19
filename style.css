@@ -1395,3 +1395,111 @@ footer p {
     }
 }
 
+/* =====================================
+   VEILLE TECHNOLOGIQUE
+===================================== */
+
+.veille-section {
+    position: relative;
+    z-index: 3;
+    max-width: 1000px;
+    margin: 80px auto 40px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.veille-section h2 {
+    color: #fff;
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 12px rgba(255,255,255,0.5);
+}
+
+.intro-veille {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    color: #fff;
+    line-height: 1.8;
+}
+
+.veille-card {
+    padding: 35px;
+    text-align: left;
+    color: #59476b;
+    background: linear-gradient(135deg, #f8f2ff, #e6d9f4);
+    border: 2px solid #d8bd83;
+    border-radius: 22px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.2);
+    transition: 0.35s ease;
+}
+
+.veille-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 28px rgba(255,255,255,0.55);
+}
+
+.veille-date {
+    display: inline-block;
+    padding: 8px 16px;
+    color: #fff;
+    background: #80649c;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.veille-card h3 {
+    color: #684b83;
+    font-size: 25px;
+    margin: 22px 0 10px;
+}
+
+.veille-source {
+    color: #9b7940;
+    font-weight: bold;
+}
+
+.veille-card h4 {
+    color: #80649c;
+    margin: 25px 0 10px;
+}
+
+.veille-card p,
+.veille-card li {
+    line-height: 1.8;
+}
+
+.veille-card ul {
+    padding-left: 25px;
+}
+
+.bouton-veille {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 22px;
+    color: white;
+    background: linear-gradient(135deg, #80649c, #b49acb);
+    border: 1px solid #d8bd83;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.bouton-veille:hover {
+    box-shadow: 0 0 20px white;
+    transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+    .veille-card {
+        padding: 22px;
+    }
+
+    .veille-card h3 {
+        font-size: 21px;
+    }
+
+    .veille-section h2 {
+        font-size: 29px;
+    }
+}
+
