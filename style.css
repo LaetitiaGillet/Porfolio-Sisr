@@ -1868,3 +1868,131 @@ footer p {
     }
 }
 
+
+/* =================================
+   SECTION VEILLE INFORMATIQUE
+================================= */
+
+.section-veille {
+    padding: 90px 8%;
+    text-align: center;
+    color: #49315f;
+    background:
+        radial-gradient(circle at top, #ffffff, transparent 55%),
+        linear-gradient(135deg, #e8dcf5, #faf5ff, #eee1fa);
+}
+
+.section-veille h2 {
+    color: #765294;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.veille-decoration {
+    color: #c49a50;
+    font-size: 2rem;
+    letter-spacing: 12px;
+    margin-bottom: 20px;
+}
+
+.veille-intro {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    line-height: 1.8;
+}
+
+.veille-sous-titre {
+    color: #765294;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+}
+
+.veille-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.veille-carte {
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #fff, #eee1fa);
+    border: 2px solid #d5b66e;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px #76559425;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.veille-carte:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #76559445;
+}
+
+.veille-icone {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.veille-carte h3 {
+    color: #765294;
+    margin-bottom: 15px;
+}
+
+.veille-carte p {
+    line-height: 1.7;
+    min-height: 115px;
+}
+
+.veille-carte a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #966c2e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.veille-carte a:hover {
+    color: #68458b;
+    text-decoration: underline;
+}
+
+.veille-thematiques {
+    margin: 55px auto 0;
+    max-width: 900px;
+}
+
+.veille-thematiques h3 {
+    color: #765294;
+    margin-bottom: 22px;
+}
+
+.veille-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.veille-tags span {
+    padding: 10px 18px;
+    border: 1px solid #c49a50;
+    border-radius: 25px;
+    background: #fffaf0;
+    color: #765294;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .veille-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .section-veille {
+        padding: 65px 5%;
+    }
+
+    .veille-carte p {
+        min-height: auto;
+    }
+}
