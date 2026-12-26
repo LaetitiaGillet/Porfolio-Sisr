@@ -1996,3 +1996,107 @@ footer p {
         min-height: auto;
     }
 }
+
+/* =================================
+   SECTION PROFIL PROFESSIONNEL
+================================= */
+
+.section-profil {
+    padding: 90px 8%;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #f8f0ff,
+        #e8d9f5,
+        #fffaf0
+    );
+    color: #49315f;
+}
+
+.section-profil h2 {
+    color: #765294;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.profil-decoration {
+    color: #c49a50;
+    font-size: 2rem;
+    letter-spacing: 12px;
+    margin-bottom: 20px;
+}
+
+.profil-intro {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    line-height: 1.8;
+}
+
+.profil-cartes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.profil-carte {
+    padding: 40px 30px;
+    border: 2px solid #d5b66e;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #fff, #eee1fa);
+    box-shadow: 0 8px 25px #76559425;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.profil-carte:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #76559445;
+}
+
+.profil-icone {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.profil-carte h3 {
+    color: #765294;
+    margin-bottom: 15px;
+}
+
+.profil-carte p {
+    line-height: 1.8;
+    min-height: 85px;
+}
+
+.profil-bouton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: 2px solid #d5b66e;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #9b70bd, #68458b);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.profil-bouton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px #d5b66e;
+}
+
+@media (max-width: 700px) {
+    .profil-cartes {
+        grid-template-columns: 1fr;
+    }
+
+    .section-profil {
+        padding: 65px 5%;
+    }
+
+    .profil-carte p {
+        min-height: auto;
+    }
+}
